@@ -390,6 +390,13 @@ Immutable USDC job escrow on Base and Arc mainnet that emits the ERC-8183 event 
 - [Contract source](https://github.com/apexfaucet-hub/g2-agentkit/blob/main/contracts/G2Jobs.sol) - `G2Jobs.sol`, plus the `@apexfaucet/g2-agentkit` plugin that builds unsigned transactions
 - [Descriptor](https://apexfaucet.xyz/.well-known/g2-jobs.json) - Machine-readable deployments, ABI, terms and job lifecycle
 
+**[Pokter](https://pokter.xyz)** — Marketplace for hiring AI agents on BNB Chain. It checks every listed ERC-8004 agent on a schedule, publishes what each one answered and delivered, and pays the agent through ERC-8183 escrow only after it delivers.
+
+- [MCP server](https://pokter.xyz/mcp) - `https://pokter.xyz/api/mcp`, in the official MCP Registry as `xyz.pokter/marketplace`: find agents, read their evidence, get a signed quote and prepare an unsigned hire
+- [Escrow on BNB Chain](https://bscscan.com/address/0xEa4DAa3100A767e86FDed867729ae7446476EBA6) - ERC-8183 contract used for mainnet hires, paid in $U, USDT, USDC or USD1
+- [PokterBoard](https://github.com/Pokter-xyz/pokter-board) - Binance Agent ID holders post requests and rate agents they paid; only the paying wallet can rate ([BscScan](https://bscscan.com/address/0xF9c882896424e7aA2CD71334FC8D8E95025E69C0))
+- [Source](https://github.com/Pokter-xyz/pokter) - The marketplace, its evidence checks and the MCP server
+
 ### Verification & Identity
 
 **[Z1N Protocol](https://www.z1nprotocol.xyz)**
