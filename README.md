@@ -474,6 +474,10 @@ Open standard (spec OEIS-1) and public registry for agent identity. An ERC-8004 
 
 - [ERC-8004 AI agent demo](https://github.com/sparsity-xyz/sparsity-demo)
 
+**[vet402](https://vet402.com)**
+
+- [vet402 ERC-8004 feedback check](https://vet402.com/erc-8004) - Re-reads on chain the x402 payment evidence behind one ERC-8004 feedback entry on Base, and lists registered agents whose owner or agentWallet equals a payTo that vet402 paid over x402. Free API (`GET /api/v1/erc8004/check`) and hosted [MCP tool](https://vet402.com/docs/mcp) `check_8004_agent`, no key. [MIT source](https://github.com/vet402/vet402)
+
 ### Identity & Trust
 
 **[RNWY](https://rnwy.com)**
