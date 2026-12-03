@@ -450,6 +450,10 @@ Open standard (spec OEIS-1) and public registry for agent identity. An ERC-8004 
 
 - [GBLIN Protocol](https://gblin.digital/agents) - NAV-backed basket token on Base (cbBTC/WETH/USDC) with an automated on-chain crash-response policy; agents hold it as treasury and pay per call via 11 x402 endpoints (CDP-settled), with a free read-only MCP server. Registered as [Agent #59286](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/59286) on the Identity Registry.
 
+**[Nirium](https://nirium.xyz)**
+
+- [Nirium on Avalanche](https://github.com/nirium-protocol/nirium-avalanche) - Payment-bound receipts for x402 on Avalanche: a signed receipt tied to one exact USDC Transfer log, checkable with a public RPC. Includes an example that points an ERC-8004 validation request at a receipt on Fuji.
+
 ### Security & Verification
 
 **[AgentForge](https://agentforge-taupe.vercel.app)**
