@@ -464,6 +464,10 @@ Open standard (spec OEIS-1) and public registry for agent identity. An ERC-8004 
 
 - [AsterPay EUR Settlement](https://asterpay.io) - EUR settlement infrastructure for x402 payments. USDC→EUR via SEPA Instant for EU/EEA businesses with MiCA compliance. Registered as [Agent #16850](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/16850) on the Identity Registry. Python SDK available (`pip install asterpay`).
 
+**[paidcheck](https://paidcheck.dev)**
+
+- [paidcheck](https://github.com/n0ctr1/paidcheck) - Checks an x402 `payTo` before the payment is signed: is it bound to the seller's ERC-8004 agent by the agent wallet or an ERC-8478 payee delegation (passes all 18 published ERC-8478 test vectors), and do the agent's ENS records (ENSIP-25/26/28/31) agree, all read at one block. Adds a Hedera profile for `0.0.x` payees, a buyer SDK hook, a hosted MCP server and a public board of live x402 sellers on Hedera. `/mint` issues the identity itself: an ENSv2 subname, an ERC-8004 registration and a payee delegation, with keys staying with the seller. MIT; registered as Agent #232 on the Identity Registry on Hedera testnet.
+
 
 **[Phala Network](https://twitter.com/PhalaNetwork)**
 
