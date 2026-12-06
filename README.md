@@ -694,6 +694,11 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - [Akashi Notari](https://github.com/self-reality/verifier) - Proof-of-existence notary for agents: anchors a file's SHA-256 hash on Base for $0.01 USDC over x402 (HTTP or MCP), with free proof lookups. Registered as [Agent #98097](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/98097) on the Base Identity Registry
 - [MCP Server](https://anchor.akashi-notari.com/mcp) - Listed on the official MCP Registry as `io.github.self-reality/akashi-notari`
 
+**[Spley Labs x402 Data API](https://github.com/spleyapp/spley-x402-data-api)**
+
+- [Spley Labs x402 Data API](https://github.com/spleyapp/spley-x402-data-api) - Zero-dependency, self-hostable HTTP 402 data gateway (Cloudflare Workers, Deno, Docker; MIT) settling USDC on Solana, Base, Arbitrum, and Polygon via PayAI across 8 endpoints (PQC TLS audit, DESIGN.md extraction, YouTube transcripts, Shopify catalogs, app store reviews, ATS tech jobs, Google Trends, website enrichment), exposing ERC-8004 `/.well-known/agent-registration.json`, `/.well-known/x402`, A2A 0.3.0 `/.well-known/agent-card.json`, and OpenAPI 3.1 `x-payment-info`.
+- [Companion MCP Server & Agent Skill](https://github.com/spleyapp/spley-mcp-data-apis) - Official MCP Registry `io.github.spleyapp/spley-mcp-data-apis` (v1.3.0, 8 zero-dependency local tools + `SKILL.md`).
+
 ### Applications & Demos
 
 **[AgentStamp](https://agentstamp.org)**
