@@ -192,6 +192,7 @@ The `type`, `name`, `description`, and `image` fields ensure compatibility with 
 ## Builder Projects
 
 ### Infrastructure & SDKs
+- **[Khoa Phan A2A & Post-Quantum ERC-8004 Validation Oracle](https://khoaphan.dev/thesis/)** - Stateless A2A v1.0.1 & ERC-8004 validation oracle issuing RFC 8785 JCS + Ed25519 and pure-stdlib NIST FIPS 205 `SLH-DSA-SHA2-128f` post-quantum security & 8-dimension IQ (`0..100` `uint8`) attestations, paired with `x402 v2` Base Mainnet USDC (`eip155:8453`) 6-gate signal forensics ([`/.well-known/erc8004.json`](https://a2a-live-node.khoap1220.workers.dev/.well-known/erc8004.json), [Oracle API](https://a2a-live-node.khoap1220.workers.dev/erc8004/attestation), [GitHub](https://github.com/khoap1220-hue/mcp-tool-guard)).
 - **[Newsatoshi Commons](https://commons.newsatoshi.org/)** - Post-quantum ERC-8004 + FIPS 205 SLH-DSA dual-identity agent gateway registered across 4 mainnets (Base `#1229992`, Arbitrum `#1692`, Optimism `#42519`, Polygon `#715`) with 14 live MCP tools, x402 v2 + zero-gas SHA-256 PayWords, ownerless 4-chain Proof-of-Backing Vaults, and a Lean 4.36 verified spending covenant kernel ([`/.well-known/erc8004.json`](https://commons.newsatoshi.org/.well-known/erc8004.json), [GitHub](https://github.com/theguysaccount/newsatoshi-commons)).
 
 **[DYOE — Know Your Agent](https://agents.dyoeway.org)**
