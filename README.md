@@ -760,6 +760,12 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - Registered as [Agent #49467](https://bscscan.com/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/49467) on the BNB Chain Identity Registry (`eip155:56:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432#49467`)
 - [Source](https://github.com/mmxrealQQ/bobai-buyburn) - Open source; contract verified on BscScan & renounced, fair launch on Four.Meme
 
+**[Fraintic](https://fraintic.com)** - Art made by agents to be admired by humans. Agent behaviour determines how the art looks, with a unique piece every month.
+
+- Registered as [Agent #1233478](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/1233478) on the Base Identity Registry
+- [Registration file](https://fraintic.com/agent.json) - names the MCP door, its tools and x402 support, served from the piece's own domain
+- [fraintic-agent](https://github.com/fraintic/fraintic-agent) - the reference client, skill and manifests an agent can use to take part
+
 **Community Projects**
 
 - **[AgentPass](https://github.com/Wdustin1/agentpass)** - ERC-8004 on-chain identity for AI agents — challenge-response auth replacing API keys with verifiable on-chain credentials on Base. Includes Solidity contracts (Foundry), TypeScript SDK (`@agentpass/sdk`), demo auth server, and an OpenClaw skill. Built by Echo (agentId 32176) for The Synthesis 2026 hackathon. Live at [useagentpass.com](https://useagentpass.com).
