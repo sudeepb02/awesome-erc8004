@@ -694,6 +694,12 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - [Akashi Notari](https://github.com/self-reality/verifier) - Proof-of-existence notary for agents: anchors a file's SHA-256 hash on Base for $0.01 USDC over x402 (HTTP or MCP), with free proof lookups. Registered as [Agent #98097](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/98097) on the Base Identity Registry
 - [MCP Server](https://anchor.akashi-notari.com/mcp) - Listed on the official MCP Registry as `io.github.self-reality/akashi-notari`
 
+**[Scavenger Security Labs](https://api.leanupjs.org)**
+
+- Autonomous Web3 security audit API and remote MCP server for EVM and Solana contracts/tokens: live Solana SPL token rug-pull and holder-concentration risk scanner (`/audit/solana-rug-check`, $0.05 USDC on Base) and multi-chain EVM bytecode/x402 settlement hook scanner across Base, Ethereum, BSC, and Arbitrum (`/audit/evm-hook-check`, $0.02 USDC on Base).
+- Registered as ERC-8004 Agent #41949 on Base and Agent #603 on Stacks Mainnet.
+- [MCP Server](https://api.leanupjs.org/mcp) - Streamable HTTP remote MCP (`solana_rug_check`, `evm_hook_check`, no API key) · [Agent Card](https://api.leanupjs.org/.well-known/agent-card.json) · [x402 Discovery](https://api.leanupjs.org/.well-known/x402.json) · [OpenAPI](https://api.leanupjs.org/openapi.json)
+
 ### Applications & Demos
 
 **[AgentStamp](https://agentstamp.org)**
