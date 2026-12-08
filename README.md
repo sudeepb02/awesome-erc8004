@@ -693,6 +693,11 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 
 - [Akashi Notari](https://github.com/self-reality/verifier) - Proof-of-existence notary for agents: anchors a file's SHA-256 hash on Base for $0.01 USDC over x402 (HTTP or MCP), with free proof lookups. Registered as [Agent #98097](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/98097) on the Base Identity Registry
 - [MCP Server](https://anchor.akashi-notari.com/mcp) - Listed on the official MCP Registry as `io.github.self-reality/akashi-notari`
+**[ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev/)**
+
+- Pay-per-call AI security, DePIN GPU arbitrage & post-quantum attestation endpoints on Base mainnet via x402 v2 (Coinbase CDP facilitator): Golem Autoimmune Firewall & MEV audit ($0.01), Cross-DePIN GPU quote ($0.005), and Post-Quantum Vault attestation ($0.01).
+- Registered as [Agent #1234477](https://www.8004scan.io/agents/base/1234477) on the Base Identity Registry (`0x8004A169FB4a3325136EB29fA0ceB6D2e539a432`) with `registration-v1` metadata at `/.well-known/agent.json`, also live on Olas Mech #789.
+- [x402scan](https://www.x402scan.com/server/91dee9b5-664f-447c-9ce6-051eea8c9daa) · [Poncho](https://tryponcho.com/m/ori-sovereign-portal.chanathep-b.workers.dev) · [Agent Card](https://ori-sovereign-portal.chanathep-b.workers.dev/.well-known/agent.json) · [OpenAPI](https://ori-sovereign-portal.chanathep-b.workers.dev/openapi.json) · [Code](https://github.com/chanathepb-netizen/ori-sovereign-portal)
 
 ### Applications & Demos
 
