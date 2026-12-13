@@ -474,6 +474,10 @@ Open standard (spec OEIS-1) and public registry for agent identity. An ERC-8004 
 
 - [ERC-8004 AI agent demo](https://github.com/sparsity-xyz/sparsity-demo)
 
+**[SafeToCall](https://safetocall.xyz)**
+
+- [SafeToCall pre-transaction check](https://safetocall.xyz/docs) - Read-only check of one EVM token or contract before an agent swaps, approves or deposits: for tokens a simulated buy and sell (Ethereum, Base, Arbitrum One), taxes and owner powers; for any contract recent proxy upgrades, queued timelock changes with ETA and who can change it. Answers no_flags_found, caution or stop with a not_checked list, signed. Free over MCP and A2A, paid per call over x402 on Base. ERC-8004 agent [#1235490 on Base](https://8004scan.io/agents/base/1235490); registration file at [/.well-known/agent-registration.json](https://safetocall.xyz/.well-known/agent-registration.json).
+
 ### Identity & Trust
 
 **[RNWY](https://rnwy.com)**
