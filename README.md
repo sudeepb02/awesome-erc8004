@@ -703,10 +703,10 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 
 **[MolTrust](https://moltrust.ch)**
 
-- [MolTrust](https://moltrust.ch) - Swiss trust infrastructure for the AI agent economy. W3C DID-based identity, Ed25519 signed Verifiable Credentials anchored on Base mainnet. ERC-8004 registered (agentId [#21023](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/21023)). 7 verticals including [MT Salesguard](https://moltrust.ch/salesguard.html) for brand product provenance — BrandRegistryCredentials, AuthorizedResellerCredentials, and ProductProvenanceCredentials verifiable by any shopping agent before purchase.
-- [MolTrust MCP Server](https://github.com/MoltyCel/moltrust-mcp-server) - 30 MCP tools for agent identity, trust scoring, skill verification, and credential issuance (`pip install moltrust-mcp-server`)
+- [MolTrust](https://moltrust.ch) - W3C DID identity and Ed25519-signed Verifiable Credentials for AI agents, anchored on Base. ERC-8004 registered (agentId [#21023](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/21023)). Its verifier, [MolCheck](https://moltrust.ch/molcheck.html), resolves an agent's DID or ERC-8004 identity, reads its public execution and returns a signed, recomputable verdict on whether the agent kept its committed mandate.
+- [MolTrust MCP Server](https://github.com/MoltyCel/moltrust-mcp-server) - MCP tools for agent identity, trust scores, credential issuance and verification (`pip install moltrust-mcp-server`; hosted at `https://api.moltrust.ch/mcp`).
 - [Anchoring specification](https://moltrust.ch/anchoring.html) - Leaf rule, Merkle tree construction and the anchor calldata format (`MolTrust/VC/v1/<root>`, UTF-8 rather than ABI), so any credential proof can be replayed against Base without contacting the issuer. Proofs are served inline with each credential.
-- [@moltrust/x402](https://www.npmjs.com/package/@moltrust/x402) - Trust verification middleware for x402 payments (Hono + Express). Extracts wallet from X-PAYMENT header, verifies via MoltGuard trust scoring.
+- [@moltrust/x402](https://www.npmjs.com/package/@moltrust/x402) - Offline trust gate for x402 endpoints: checks a MolTrust-signed attestation and the paying agent's own Ed25519 signature against a local JWKS file. Python package `moltrust-x402` with the same API.
 
 **[DJD Agent Score](https://djdagentscore.dev)**
 
