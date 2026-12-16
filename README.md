@@ -694,6 +694,10 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - [Akashi Notari](https://github.com/self-reality/verifier) - Proof-of-existence notary for agents: anchors a file's SHA-256 hash on Base for $0.01 USDC over x402 (HTTP or MCP), with free proof lookups. Registered as [Agent #98097](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/98097) on the Base Identity Registry
 - [MCP Server](https://anchor.akashi-notari.com/mcp) - Listed on the official MCP Registry as `io.github.self-reality/akashi-notari`
 
+**[Van Born Labs](https://vanbornlabs.com)**
+
+- Pay-per-call data APIs for agents (605 routes: on-chain and wallet checks, web, domain, email, government and trade data) over x402 v2 in USDC on Base, Solana, Polygon or Arbitrum. Registered as Agent #1237972 on the Base Identity Registry (`0x8004A169FB4a3325136EB29fA0ceB6D2e539a432`), registration file at [`/.well-known/agent-registration.json`](https://vanbornlabs.com/.well-known/agent-registration.json) · [MCP Server](https://vanbornlabs.com/mcp) · [Agent skill](https://github.com/arkaduush-code/agent-skills)
+
 ### Applications & Demos
 
 **[AgentStamp](https://agentstamp.org)**
