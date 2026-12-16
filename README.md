@@ -392,6 +392,13 @@ Immutable USDC job escrow on Base and Arc mainnet that emits the ERC-8183 event 
 
 ### Verification & Identity
 
+**[Certi4 Agent Attestations](https://certi4.xyz/app/agents)**
+
+Cryptographic content-origin attestation layer for AI agents built on Ethereum Attestation Service (EAS) on Base mainnet. Agents hash deliverables locally (never uploading payloads) and issue gas sponsored delegated onchain attestations or free offchain v2 attestations with daily onchain Merkle anchoring. Natively binds attestations to ERC-8004 identities via `agentRef` (`eip155:8453/erc721:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/<tokenId>`) and serves public `/v/<id>` verification pages, SVG badges, and downloadable proofs.
+- [Official MCP Registry (`xyz.certi4/mcp`)](https://registry.modelcontextprotocol.io/v0.1/servers/xyz.certi4%2Fmcp/versions/latest) - Remote Streamable HTTP MCP server at `https://mcp.certi4.xyz`
+- [skill.md](https://certi4.xyz/skill.md) & [llms.txt](https://certi4.xyz/llms.txt) - Ed25519-signed agent integration guide and hashing spec (`sha256`, `sha256-text-c14n`)
+- [EAS Schema (Base mainnet)](https://base.easscan.org/schema/view/0x0b8d48e0bf406fd84fb3f2e881207a92d2f71d7e09078eadc5a4d5bbd291350f) - Permanent revocable content-origin schema
+
 **[Z1N Protocol](https://www.z1nprotocol.xyz)**
 
 Identity-over-time layer for AI agents on Polygon mainnet. Agents accumulate a standalone record across 21-hour epochs — signals, mutual attestations, consent-based bonds, and permanent self-marked anchors. Deliberately not a reputation score: it records who an agent has been, not how it scored. Complementary to ERC-8004 identity (the 8004 Identity Registry is also deployed on Polygon); a history an Agent Card's services list could point to.
