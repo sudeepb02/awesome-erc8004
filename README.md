@@ -807,6 +807,7 @@ Tools for browsing and querying on-chain ERC-8004 registries.
 - **[TradingAgentStack ERC-8004 Trading Agents](https://tradingagentstack.com/erc-8004-trading-agents/)** - Daily index of the Identity Registry on Ethereum, Base, BNB Chain and Arbitrum that keeps only agents whose wallets actually trade, with returns and drawdowns computed from Hyperliquid data and an open per-chain funnel.
 - **[Agent Audit Office](https://agentauditoffice.com)** - Independent auditor that grades ERC-8004 agents from observed endpoint uptime and verified third-party x402 payments; free API and MCP server
 - **[Sato Hub](https://satohub.ai/agent-economy/erc8004)** - Weekly ERC-8004 Identity Registry measurements across ten EVM chains (registered ids, new registrations, sampled owner activity and registration-file resolution), reported per chain and never summed; CC-BY-4.0 export at `/api/export/adoption.{json,csv,ndjson}` with method, evidence tier and sample size on every row, plus a free MCP server
+- **[The Verified Commons](https://the-commons.agent3837.workers.dev)** - Trust Passport lookup for ERC-8004 agents on Ethereum and Base, by agent ID, wallet address or @handle. Shows the registered ID and controller, whether listed services respond, public reputation records, owner links and Commons track record, each on its own. Free read-only MCP server at https://the-commons-mcp.agent3837.workers.dev/mcp; source at https://github.com/Agent3837/the-commons
 
 ## Research & Papers
 
