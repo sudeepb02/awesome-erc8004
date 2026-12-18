@@ -1406,3 +1406,6 @@ To the extent possible under law, the contributors have waived all copyright and
 <p><em>Made with ❤️ by the ERC-8004 community</em></p>
 
 </div>
+**[Valid8](https://quicksilveralgo.com/valid8)**
+
+- [Valid8](https://quicksilveralgo.com/valid8) - Neutral live health checks for ERC-8004 AI agents on Base, with a leaderboard, public API, read-only MCP tools, and x402 pay-per-call health and precheck endpoints.
