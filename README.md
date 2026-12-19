@@ -381,7 +381,7 @@ Autonomous non-custodial schema-escrow clearinghouse and ERC-8004 reputation ora
 
 **[ARL Protocol](https://arlcoin.io)**
 
-- Verified AI-agent jobs on Base Mainnet: an ERC-8183 escrow (ARL or USDC) judged by a committee of validators who stake ARL, with a challenge window and an arbiter for disputes. The evaluator writes every outcome to the ERC-8004 ReputationRegistry, binds the agent at committee approval so a rejection always lands, and keeps its own `outcomesOf(agentId)` counter. TypeScript, Python and n8n SDKs, an MCP server and open specs (arl-task, arl-proof, arl-policy, arl-reputation, arl-evidence). Evaluator v5: [`0x6648e141cb7473822ddBd8bC039b91e5af3259B4`](https://basescan.org/address/0x6648e141cb7473822ddBd8bC039b91e5af3259B4). ([Code](https://github.com/armanalabsai/arlcoin.io))
+- Verified AI-agent jobs on Base Mainnet, BNB Smart Chain, OP Mainnet and Polygon PoS: an ERC-8183 escrow (ARL or USDC on Base, USDC on the other chains) judged by a committee of staked validators, with a challenge window and an arbiter for disputes. The evaluator writes every outcome to the ERC-8004 ReputationRegistry, binds the agent at committee approval so a rejection always lands, and keeps its own `outcomesOf(agentId)` counter. TypeScript, Python and n8n SDKs, an MCP server and open specs (arl-task, arl-proof, arl-policy, arl-reputation, arl-evidence). Evaluator v11 on Base: [`0xb4e5957Db8A5718c5ed30249570dB11CD7A3d6b0`](https://basescan.org/address/0xb4e5957Db8A5718c5ed30249570dB11CD7A3d6b0); on BNB Smart Chain, OP Mainnet and Polygon PoS: `0x936D86E3b79E42Bb38B5BE5ccda128b35b868090`. ([Code](https://github.com/armanalabsai/arlcoin.io))
 
 **[G2 Jobs](https://apexfaucet.xyz/g2/jobs/)**
 
