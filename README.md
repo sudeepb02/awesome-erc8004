@@ -694,6 +694,11 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - [Akashi Notari](https://github.com/self-reality/verifier) - Proof-of-existence notary for agents: anchors a file's SHA-256 hash on Base for $0.01 USDC over x402 (HTTP or MCP), with free proof lookups. Registered as [Agent #98097](https://basescan.org/nft/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432/98097) on the Base Identity Registry
 - [MCP Server](https://anchor.akashi-notari.com/mcp) - Listed on the official MCP Registry as `io.github.self-reality/akashi-notari`
 
+**[mcpmultitool.com](https://mcpmultitool.com)**
+
+- Deterministic trust, verification & compliance layer for autonomous agents exposing 32 stateless MCP/REST tools: revocable zero-PII Know-Your-Agent (KYA) Trust Cards ([live showcase](https://mcpmultitool.com/api/v1/kya/official-mcpmultitool)), non-custodial spend-policy co-signing (`agent_spend_policy_cosigner`), RAM-only selective-disclosure audit packs (`selective_disclosure_audit_pack`), static Tari Ootle Rust/WASM privacy linting, ERC-8183 / ERC-8004 escrow deliverable evaluation (`evaluate_agent_deliverable`), Google AP2 intent-mandate verification (`verify_intent_mandate`), 6-tool Zero-Retention Privacy Cleanroom, and Anti-RE Shield with offline-verifiable ES256 + Ed25519 receipts ([`/verify`](https://mcpmultitool.com/verify)). Supports Base & Solana Mainnet USDC via x402 v2, RFC 9578 Blind-x402, monthly Stripe API keys, and a free 10/day keyless sandbox.
+- [MCP Server](https://mcpmultitool.com/mcp) - Published on the Official MCP Registry as `com.mcpmultitool/mcp` · [Live KYA Showcase](https://mcpmultitool.com/api/v1/kya/official-mcpmultitool) · [ERC-8004 Manifest](https://mcpmultitool.com/.well-known/erc-8004.json) · [Agent Card](https://mcpmultitool.com/.well-known/agent-card.json) · [Receipt JWKS](https://mcpmultitool.com/.well-known/receipt-jwks.json) · [OpenAPI](https://mcpmultitool.com/openapi.json) · [GitHub (MIT)](https://github.com/grainbelter/grainbelter-x402-extract-mcp)
+
 ### Applications & Demos
 
 **[AgentStamp](https://agentstamp.org)**
