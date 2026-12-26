@@ -192,6 +192,7 @@ The `type`, `name`, `description`, and `image` fields ensure compatibility with 
 ## Builder Projects
 
 ### Infrastructure & SDKs
+- **[TxGuard](https://txguard.aiutino-sfida.workers.dev)** - Pre-sign transaction, token honeypot, EIP-712/ERC-4337/EIP-7702, and x402 merchant firewall for autonomous agents across 10 EVM chains + Solana. Registered on Base ERC-8004 (agentId 1238046), exposing 14 MCP tools, A2A JSON-RPC 2.0 (55/55 TCK MUST), EIP-191 signed verdicts, and pay-after-success x402 forensic reports ($0.01-$0.03 USDC on Base) ([Agent Card](https://txguard.aiutino-sfida.workers.dev/.well-known/agent-card.json), [x402 manifest](https://txguard.aiutino-sfida.workers.dev/.well-known/x402.json), [GitHub](https://github.com/idioma/txguard)).
 - **[Newsatoshi Commons](https://commons.newsatoshi.org/)** - Post-quantum ERC-8004 + FIPS 205 SLH-DSA dual-identity agent gateway registered across 4 mainnets (Base `#1229992`, Arbitrum `#1692`, Optimism `#42519`, Polygon `#715`) with 14 live MCP tools, x402 v2 + zero-gas SHA-256 PayWords, ownerless 4-chain Proof-of-Backing Vaults, and a Lean 4.36 verified spending covenant kernel ([`/.well-known/erc8004.json`](https://commons.newsatoshi.org/.well-known/erc8004.json), [GitHub](https://github.com/theguysaccount/newsatoshi-commons)).
 
 **[DYOE — Know Your Agent](https://agents.dyoeway.org)**
