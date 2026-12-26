@@ -808,6 +808,7 @@ Tools for browsing and querying on-chain ERC-8004 registries.
 - **[Agent Audit Office](https://agentauditoffice.com)** - Independent auditor that grades ERC-8004 agents from observed endpoint uptime and verified third-party x402 payments; free API and MCP server
 - **[Sato Hub](https://satohub.ai/agent-economy/erc8004)** - Weekly ERC-8004 Identity Registry measurements across ten EVM chains (registered ids, new registrations, sampled owner activity and registration-file resolution), reported per chain and never summed; CC-BY-4.0 export at `/api/export/adoption.{json,csv,ndjson}` with method, evidence tier and sample size on every row, plus a free MCP server
 
+- **[TRUST](https://trust-directory.yiwo2025.workers.dev)** - Free directory and API for ERC-8004 on Ethereum mainnet: 59,536 registrations indexed (59,535 unique agents), 713 screened agent profiles with trust scores, and static pattern review for 300 MCP skills
 ## Research & Papers
 
 _Academic papers and research related to ERC-8004 and trustless agents._
