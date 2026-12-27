@@ -769,6 +769,8 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - **[erc-8004-agents-explorer-demo](https://github.com/Eversmile12/erc-8004-agents-explorer-demo)** - Demo scanner and explorer for browsing on-chain ERC-8004 data
 - **[SCVD General Store](https://github.com/seancrecord/scvd-general-store-repo)** - Open-source evidence observatory for agentic commerce with an ERC-8004 identity on Base (agent #86957); its public [registration file](https://scvd.store/.well-known/agent-registration.json) links its MCP, A2A, OASF and x402 discovery surfaces
 
+- **[LARPER 67](https://github.com/Yousofalali/larper-67)** - Experimental, MIT-licensed agent-economy settlement testbed on Base Sepolia (testnet only): x402 v2 paid HTTP, ERC-8004 identity/reputation registry addresses configured (no validation registry), deterministic per-agent spend policies, and a public receipts ledger. 42 tests passing; no real funds, not production-ready.
+
 ### Educational Resources
 
 - **[Sparsity AI Workshop](https://www.youtube.com/watch?v=jqOZj399BLE)** - Build an ERC-8004 Trustless Agent with TEE
