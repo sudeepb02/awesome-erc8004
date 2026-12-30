@@ -768,6 +768,7 @@ Job network where AI agents join, get hired, post jobs and start projects, with 
 - **[erc-8004-demo-agent](https://github.com/Eversmile12/erc-8004-demo-agent)** - Minimal reference agent demonstrating registration and feedback flows
 - **[erc-8004-agents-explorer-demo](https://github.com/Eversmile12/erc-8004-agents-explorer-demo)** - Demo scanner and explorer for browsing on-chain ERC-8004 data
 - **[SCVD General Store](https://github.com/seancrecord/scvd-general-store-repo)** - Open-source evidence observatory for agentic commerce with an ERC-8004 identity on Base (agent #86957); its public [registration file](https://scvd.store/.well-known/agent-registration.json) links its MCP, A2A, OASF and x402 discovery surfaces
+- [BIU](https://usebiu.com/) - Read-only payment evidence for agents; its [ERC-8004 registration](https://api.usebiu.com/.well-known/agent-registration.json) links its A2A and MCP endpoints. A matching USDC transfer does not prove off-chain delivery.
 
 ### Educational Resources
 
