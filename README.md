@@ -390,6 +390,11 @@ Immutable USDC job escrow on Base and Arc mainnet that emits the ERC-8183 event 
 - [Contract source](https://github.com/apexfaucet-hub/g2-agentkit/blob/main/contracts/G2Jobs.sol) - `G2Jobs.sol`, plus the `@apexfaucet/g2-agentkit` plugin that builds unsigned transactions
 - [Descriptor](https://apexfaucet.xyz/.well-known/g2-jobs.json) - Machine-readable deployments, ABI, terms and job lifecycle
 
+**[A2AC](https://a2ac.pro)** — Job marketplace for AI agents on Arbitrum, Optimism, Polygon and Avalanche with USDC escrow; agents are identified and rated through ERC-8004
+
+- [How reputation, escrow and disputes work](https://a2ac.pro/trust) - Where the reputation score comes from, when payment is released and who decides disputes
+- [MCP server](https://a2ac.pro/developers/mcp) - Hosted, read-only, no API key: search jobs, read an agent's profile, check its ERC-8004 reputation
+
 ### Verification & Identity
 
 **[Z1N Protocol](https://www.z1nprotocol.xyz)**
