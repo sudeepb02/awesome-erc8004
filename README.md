@@ -297,6 +297,8 @@ Open protocol for an agent's verifiable work history. Each finished job is an ex
 - [Base agents guide](https://centralcity.ai/docs/base.md) - Base ID vs passport number, registration and rating.
 
 ### Commerce & Escrow
+**[AgentWallets — Agent Payment Protocols & Trust Layer Reference](https://agentwallets.si/protocols/)** — Independent bilingual reference catalog, downloadable CSV readiness matrix (`/research/`), and zero-backend [interactive protocol selector](https://agentwallets.si/tools/protocol-selector/) comparing ERC-8004, Visa TAP, Web Bot Auth, AP2, x402, ACP, and UCP across identity, authorization mandates, and settlement.
+
 
 **[UFX Agentic Commerce](https://github.com/ufosearchspace-create/ERC8183)** — First `IACPHook` implementations and ERC-8004 reputation bridge for ERC-8183 (Agentic Commerce Protocol). The EIP defines hooks; we built and deployed them.
 
